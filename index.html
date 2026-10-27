@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="A personal portfolio exploring cybersecurity, Linux, networking, and programming."
+    />
+    <meta name="theme-color" content="#09090b" />
+    <title>Balaji Sundarraj</title>
+    <link rel="icon" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("portfolio-theme") || "dark";
+      } catch (e) {}
+    </script>
+    <script src="portfolio.js" defer></script>
+  </head>
+  <body>
+    <a href="#about" class="skip">Skip to content</a>
+    <main>
+      <section id="hero" class="reveal">
+        <div class="intro">
+          <h1>Hi, I'm <span id="name">Balaji Sundarraj</span></h1>
+          <p id="headline">
+            Cybersecurity Enthusiast | Linux & Networking | C & Python |
+            Learning by building.
+          </p>
+        </div>
+        <div class="avatar" aria-label="Balaji Sundarraj">
+          <span id="initials">BS</span
+          ><img id="portrait" hidden alt="Profile photograph" />
+        </div>
+      </section>
+      <section id="music" class="reveal">
+        <div class="music-caption">
+          <button id="play-label" class="small-label">Play Song ▶</button
+          ><span>Click play and explore my world with a favorite track</span>
+        </div>
+        <div class="music-player">
+          <img
+            src="assets/cover.svg"
+            alt="Blue mountains beneath a night sky"
+            class="cover"
+          />
+          <div class="track">
+            <div class="track-status">
+              <span class="equalizer" aria-hidden="true"
+                ><i
+                  style="
+                    --bar-height: 4px;
+                    --bar-speed: 650ms;
+                    --bar-delay: -0ms;
+                  "
+                ></i
+                ><i
+                  style="
+                    --bar-height: 8px;
+                    --bar-speed: 760ms;
+                    --bar-delay: -93ms;
+                  "
+                ></i
+                ><i
+                  style="
+                    --bar-height: 12px;
+                    --bar-speed: 870ms;
+                    --bar-delay: -186ms;
+                  "
+                ></i
+                ><i
+                  style="
+                    --bar-height: 7px;
+                    --bar-speed: 980ms;
+                    --bar-delay: -279ms;
+                  "
+                ></i
+                ><i
+                  style="
+                    --bar-height: 15px;
+                    --bar-speed: 650ms;
+                    --bar-delay: -372ms;
+                  "
+                ></i
+                ><i
+                  style="
+                    --bar-height: 10px;
+                    --bar-speed: 760ms;
+                    --bar-delay: -465ms;
+                  "
+                ></i
+                ><i
+                  style="
+                    --bar-height: 5px;
+                    --bar-speed: 870ms;
+                    --bar-delay: -558ms;
+                  "
+                ></i
+                ><i
+                  style="
+                    --bar-height: 13px;
+                    --bar-speed: 980ms;
+                    --bar-delay: -651ms;
+                  "
+                ></i
+                ><i
+                  style="
+                    --bar-height: 9px;
+                    --bar-speed: 650ms;
+                    --bar-delay: -744ms;
+                  "
+                ></i
+                ><i
+                  style="
+                    --bar-height: 16px;
+                    --bar-speed: 760ms;
+                    --bar-delay: -837ms;
+                  "
+                ></i
+                ><i
+                  style="
+                    --bar-height: 11px;
+                    --bar-speed: 870ms;
+                    --bar-delay: -930ms;
+                  "
+                ></i
+                ><i
+                  style="
+                    --bar-height: 6px;
+                    --bar-speed: 980ms;
+                    --bar-delay: -1023ms;
+                  "
+                ></i
+                ><i
+                  style="
+                    --bar-height: 12px;
+                    --bar-speed: 650ms;
+                    --bar-delay: -1116ms;
+                  "
+                ></i
+                ><i
+                  style="
+                    --bar-height: 7px;
+                    --bar-speed: 760ms;
+                    --bar-delay: -1209ms;
+                  "
+                ></i></span
+              ><span id="play-status" class="sr-only" role="status"
+                >Music ready to play</span
+              >
+            </div>
+            <h3>Late Night Focus</h3>
+            <p>Original ambient · a little space to think</p>
+          </div>
+          <button class="play" id="play" aria-label="Play music">
+            <svg viewBox="0 0 24 24">
+              <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+            </svg></button
+          ><audio id="audio" src="assets/focus.wav" loop preload="none"></audio>
+        </div>
+      </section>
+      <section id="about" class="reveal">
+        <h2>About</h2>
+        <p id="bio" class="body-copy">
+          I'm curious about how systems work and how to make them more secure.
+          I'm building my foundation in cybersecurity, networking, Linux, and
+          programming through hands-on practice. My learning includes exploring
+          network traffic with Wireshark, practicing web security in local labs,
+          and writing small programs in C and Python. This portfolio is a place
+          to share my learning, document experiments, and turn ideas into
+          practical projects.
+        </p>
+      </section>
+      <section id="work" class="reveal">
+        <h2>Work Experience</h2>
+        <div class="experience-list">
+          <details>
+            <summary>
+              <span class="role-icon"
+                ><svg viewBox="0 0 24 24">
+                  <path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6Z" />
+                  <path d="m8 12 3 3 5-6" /></svg></span
+              ><span class="role"
+                ><strong
+                  >Cybersecurity Learner <span class="chevron">›</span></strong
+                ><small>Hands-on labs & independent study</small></span
+              ><span class="period">Learning</span>
+            </summary>
+            <p>
+              Building foundational skills through authorized practice
+              environments. Exploring web security with Burp Suite and DVWA,
+              packet analysis with Wireshark, and security monitoring concepts.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <span class="role-icon"
+                ><svg viewBox="0 0 24 24">
+                  <rect x="3" y="4" width="18" height="14" rx="2" />
+                  <path d="m7 8 3 3-3 3m6 0h4M8 21h8m-4-3v3" /></svg></span
+              ><span class="role"
+                ><strong
+                  >Linux & Networking <span class="chevron">›</span></strong
+                ><small>Personal learning environment</small></span
+              ><span class="period">Learning</span>
+            </summary>
+            <p>
+              Practicing Linux commands, application configuration, permissions,
+              network protocols, subnetting, and VLAN fundamentals. Learning by
+              setting up and troubleshooting a personal lab.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <span class="role-icon"
+                ><svg viewBox="0 0 24 24">
+                  <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18" /></svg></span
+              ><span class="role"
+                ><strong
+                  >C & Python Programming <span class="chevron">›</span></strong
+                ><small>Practice programs & debugging</small></span
+              ><span class="period">Learning</span>
+            </summary>
+            <p>
+              Learning pointers, arrays, memory, and debugging with GDB in C.
+              Practicing Python list operations and command-line programs,
+              alongside basic HTML and JavaScript.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="skills" class="reveal">
+        <h2>Skills</h2>
+        <ul class="skill-list" aria-label="Technical skills">
+          <li class="skill-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3" y="4" width="18" height="16" rx="3" />
+              <path d="m7 8 3 4-3 4m6 0h4" /></svg
+            ><span>Linux</span>
+          </li>
+          <li class="skill-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="8" y="2" width="8" height="6" rx="1.5" />
+              <rect x="2" y="16" width="7" height="6" rx="1.5" />
+              <rect x="15" y="16" width="7" height="6" rx="1.5" />
+              <path d="M12 8v4M5.5 16v-4h13v4" /></svg
+            ><span>Networking Fundamentals</span>
+          </li>
+          <li class="skill-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M3 19c6-1 5-12 14-16-1 6 0 10 4 16Z" />
+              <path d="M3 22h18" /></svg
+            ><span>Wireshark</span>
+          </li>
+          <li class="skill-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="m12 2 8 4v6c0 5-8 10-8 10s-8-5-8-10V6Z" />
+              <path d="M8 9h8l-3-3m3 9H8l3 3" /></svg
+            ><span>Burp Suite</span>
+          </li>
+          <li class="skill-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M15.5 8.5a5 5 0 1 0 0 7" /></svg
+            ><span>C Programming</span>
+          </li>
+          <li class="skill-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path
+                d="M12 3H8a3 3 0 0 0-3 3v5h10V7h4a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3h-4v4H9a3 3 0 0 1-3-3v-4H2v-4a3 3 0 0 1 3-3"
+              />
+              <path d="M12 3h3a3 3 0 0 1 3 3v1M9 17h6" />
+              <circle cx="9" cy="6" r=".7" fill="currentColor" stroke="none" />
+              <circle
+                cx="12"
+                cy="18.5"
+                r=".7"
+                fill="currentColor"
+                stroke="none"
+              /></svg
+            ><span>Python</span>
+          </li>
+          <li class="skill-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="7" y="7" width="10" height="13" rx="5" />
+              <path
+                d="m9 3 3 4 3-4M3 8l4 3m-4 4h4m-4 6 4-3m14-10-4 3m4 4h-4m4 6-4-3M12 8v12"
+              /></svg
+            ><span>GDB</span>
+          </li>
+          <li class="skill-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18" /></svg
+            ><span>HTML &amp; JavaScript</span>
+          </li>
+          <li class="skill-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="m12 2 8 4v6c0 5-8 10-8 10S4 17 4 12V6Z" />
+              <path d="m8 12 3 3 5-6" /></svg
+            ><span>Web Security Labs</span>
+          </li>
+        </ul>
+      </section>
+      <section id="projects" class="reveal">
+        <header class="section-intro">
+          <span class="section-label">My Projects</span>
+          <h2>
+            Check out my latest<br class="desktop-break" />
+            work
+          </h2>
+          <p>
+            A collection of practice projects and ideas I'm exploring as I
+            learn. Click a project to see the approach.
+          </p>
+        </header>
+        <div class="project-grid" id="project-grid"></div>
+      </section>
+      <section id="contact" class="reveal">
+        <span class="section-label">Contact</span>
+        <h2>Get in Touch</h2>
+        <p>
+          Have a question, a project idea, or something interesting to share?
+          <button class="inline-link" id="contact-link">Let's connect.</button>
+        </p>
+      </section>
+      <footer>
+        <span id="footer-name"> </span>
+      </footer>
+    </main>
+    <nav class="dock" aria-label="Portfolio navigation">
+      <a href="#hero" aria-label="Home" data-tip="Home"
+        ><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path
+            d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-8H9v8H4a1 1 0 0 1-1-1Z"
+          /></svg
+      ></a>
+      <span class="divider"></span>
+      <button data-social="github" aria-label="GitHub" data-tip="GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.94.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.57 0-1.23.44-2.24 1.15-3.03-.12-.29-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.62 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.69.11 2.98.72.79 1.15 1.8 1.15 3.03 0 4.33-2.63 5.28-5.14 5.56.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"
+          />
+        </svg>
+      </button>
+      <button data-social="linkedin" aria-label="LinkedIn" data-tip="LinkedIn">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect
+            x="1.5"
+            y="1.5"
+            width="21"
+            height="21"
+            rx="1.5"
+            fill="currentColor"
+            stroke="none"
+          />
+          <g fill="var(--bg)" stroke="none">
+            <circle cx="6.5" cy="6.8" r="1.6" />
+            <path
+              d="M5 9.5h3v10H5ZM10 9.5h2.9v1.4c.6-1 1.5-1.7 3.1-1.7 3 0 3.6 1.9 3.6 4.5v5.8h-3v-5.2c0-1.3-.1-2.6-1.7-2.6s-1.9 1.3-1.9 2.5v5.3h-3Z"
+            />
+          </g>
+        </svg>
+      </button>
+      <button data-social="x" aria-label="X" data-tip="X">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.5 5.5 22H2.3l8.2-9.4L.8 2h6.5l5.5 7.2ZM17.9 20h1.7L6.4 3.9H4.6Z"
+          />
+        </svg>
+      </button>
+      <button data-social="youtube" aria-label="YouTube" data-tip="YouTube">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M23 7.2a3.1 3.1 0 0 0-2.2-2.3C18.9 4.4 12 4.4 12 4.4s-6.9 0-8.8.5A3.1 3.1 0 0 0 1 7.2a32.2 32.2 0 0 0 0 9.6 3.1 3.1 0 0 0 2.2 2.3c1.9.5 8.8.5 8.8.5s6.9 0 8.8-.5a3.1 3.1 0 0 0 2.2-2.3 32.2 32.2 0 0 0 0-9.6Z"
+          />
+          <path d="m9.5 8.5 6 3.5-6 3.5Z" fill="var(--bg)" stroke="none" />
+        </svg>
+      </button>
+      <button
+        data-social="instagram"
+        aria-label="Instagram"
+        data-tip="Instagram"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect x="2" y="2" width="20" height="20" rx="5.5" />
+          <circle cx="12" cy="12" r="4.5" />
+          <circle cx="18" cy="6" r="1" fill="currentColor" stroke="none" />
+        </svg>
+      </button>
+      <button data-social="calendar" aria-label="Calendar" data-tip="Calendar">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect x="3" y="5" width="18" height="16" rx="2" />
+          <path d="M7 2v6m10-6v6M3 10h18" />
+        </svg>
+      </button>
+      <span class="divider"></span>
+      <button id="theme" aria-label="Switch to light theme" data-tip="Theme">
+        <svg
+          class="moon"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path d="M20.5 13.5A9 9 0 0 1 10.5 3a9 9 0 1 0 10 10.5Z" />
+          <path
+            d="m7 3 .4 1.2L9 4.5l-1.6.4L7 6l-.4-1.1L5 4.5l1.6-.3ZM3 10l.4 1.3L5 12l-1.6.4L3 14l-.4-1.6L1 12l1.6-.7Z"
+            fill="currentColor"
+            stroke="none"
+          />
+          <path
+            d="m14 7 .5 1.5L16 9l-1.5.5L14 11l-.5-1.5L12 9l1.5-.5Z"
+            fill="currentColor"
+            stroke="none"
+          /></svg
+        ><svg
+          class="sun"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"
+          />
+        </svg>
+      </button>
+    </nav>
+    <dialog id="project-dialog">
+      <button class="close" aria-label="Close project">×</button>
+      <div id="project-content"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
