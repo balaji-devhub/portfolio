@@ -1,0 +1,1 @@
+Open index.html in a browser. Keep all assets together. Edit index.html and PROFILE links directly. The music player has a single play control. The robot performs its six-second greeting above the music player when it first comes into view.

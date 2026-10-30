@@ -1,579 +1,67 @@
-<!doctype html>
-<html lang="en" data-theme="dark">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
-    />
-    <meta
-      name="description"
-      content="A personal portfolio exploring cybersecurity, Linux, networking, and programming."
-    />
-    <meta name="theme-color" content="#09090b" />
-    <title>Balaji Sundarraj</title>
-    <link rel="icon" href="loading" />
-    <link rel="stylesheet" href="style.css" />
-
-    <script>
-      try {
-        document.documentElement.dataset.theme =
-          localStorage.getItem("portfolio-theme") || "dark";
-      } catch (e) {}
-    </script>
-
-    <script src="portfolio.js" defer></script>
-  </head>
-
-  <body>
-    <a href="#about" class="skip">Skip to content</a>
-
-    <main>
-      <!-- HERO -->
-      <section id="hero" class="reveal">
-        <div class="intro">
-          <h1>Hi, I'm <span id="name">Balaji Sundarraj</span></h1>
-          <p id="headline">
-            Cybersecurity Enthusiast | Linux &amp; Networking | C &amp; Python |
-            Learning by building.
-          </p>
-        </div>
-
-        <div class="avatar" aria-label="Balaji Sundarraj">
-          <img
-            id="portrait"
-            src="https://res.cloudinary.com/dbeno0zwj/image/upload/v1793243576/IMG_20261029_084032_kckp8x.png"
-            alt="Profile photograph"
-          />
-        </div>
-      </section>
-
-      <!-- MUSIC PLAYER -->
-      <section id="music" class="reveal">
-        <div class="music-caption">
-          <button id="play-label" class="small-label" type="button">
-            Play Song ▶
-          </button>
-          <span>Click play and explore my world with a favorite track</span>
-        </div>
-
-        <div class="music-player">
-          <img
-            src="assets/cover.svg"
-            alt="Blue mountains beneath a night sky"
-            class="cover"
-          />
-
-          <div class="track">
-            <div class="track-status">
-              <span class="equalizer" aria-hidden="true">
-                <i style="--bar-height:4px;--bar-speed:650ms;--bar-delay:0ms"></i>
-                <i style="--bar-height:8px;--bar-speed:760ms;--bar-delay:-93ms"></i>
-                <i style="--bar-height:12px;--bar-speed:870ms;--bar-delay:-186ms"></i>
-                <i style="--bar-height:7px;--bar-speed:980ms;--bar-delay:-279ms"></i>
-                <i style="--bar-height:15px;--bar-speed:650ms;--bar-delay:-372ms"></i>
-                <i style="--bar-height:10px;--bar-speed:760ms;--bar-delay:-465ms"></i>
-                <i style="--bar-height:5px;--bar-speed:870ms;--bar-delay:-558ms"></i>
-                <i style="--bar-height:13px;--bar-speed:980ms;--bar-delay:-651ms"></i>
-                <i style="--bar-height:9px;--bar-speed:650ms;--bar-delay:-744ms"></i>
-                <i style="--bar-height:16px;--bar-speed:760ms;--bar-delay:-837ms"></i>
-                <i style="--bar-height:11px;--bar-speed:870ms;--bar-delay:-930ms"></i>
-                <i style="--bar-height:6px;--bar-speed:980ms;--bar-delay:-1023ms"></i>
-                <i style="--bar-height:12px;--bar-speed:650ms;--bar-delay:-1116ms"></i>
-                <i style="--bar-height:7px;--bar-speed:760ms;--bar-delay:-1209ms"></i>
-              </span>
-
-              <span id="play-status" class="sr-only" role="status">
-                Music ready to play
-              </span>
-            </div>
-
-            <h3>Late Night Focus</h3>
-            <p>Original ambient · a little space to think</p>
-          </div>
-
-          <button class="play" id="play" type="button" aria-label="Play music">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
-            </svg>
-          </button>
-
-          <audio id="audio" src="assets/focus.wav" loop preload="none"></audio>
-        </div>
-      </section>
-
-      <!-- ABOUT -->
-      <section id="about" class="reveal">
-        <h2>About</h2>
-        <p id="bio" class="body-copy">
-          I'm curious about how systems work and how to make them more secure.
-          I'm building my foundation in cybersecurity, networking, Linux, and
-          programming through hands-on practice. My learning includes exploring
-          network traffic with Wireshark, practicing web security in local labs,
-          and writing small programs in C and Python. This portfolio is a place
-          to share my learning, document experiments, and turn ideas into
-          practical projects.
-        </p>
-      </section>
-
-      <!-- EXPERIENCE -->
-      <section id="work" class="reveal">
-        <h2>Work Experience</h2>
-
-        <div class="experience-list">
-          <details>
-            <summary>
-              <span class="role-icon">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6Z" />
-                  <path d="m8 12 3 3 5-6" />
-                </svg>
-              </span>
-
-              <span class="role">
-                <strong>Cybersecurity Learner <span class="chevron">›</span></strong>
-                <small>Hands-on labs &amp; independent study</small>
-              </span>
-
-              <span class="period">Learning</span>
-            </summary>
-
-            <p>
-              Building foundational skills through authorized practice
-              environments. Exploring web security with Burp Suite and DVWA,
-              packet analysis with Wireshark, and security monitoring concepts.
-            </p>
-          </details>
-
-          <details>
-            <summary>
-              <span class="role-icon">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <rect x="3" y="4" width="18" height="14" rx="2" />
-                  <path d="m7 8 3 3-3 3m6 0h4M8 21h8m-4-3v3" />
-                </svg>
-              </span>
-
-              <span class="role">
-                <strong>Linux &amp; Networking <span class="chevron">›</span></strong>
-                <small>Personal learning environment</small>
-              </span>
-
-              <span class="period">Learning</span>
-            </summary>
-
-            <p>
-              Practicing Linux commands, application configuration, permissions,
-              network protocols, subnetting, and VLAN fundamentals. Learning by
-              setting up and troubleshooting a personal lab.
-            </p>
-          </details>
-
-          <details>
-            <summary>
-              <span class="role-icon">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18" />
-                </svg>
-              </span>
-
-              <span class="role">
-                <strong>C &amp; Python Programming <span class="chevron">›</span></strong>
-                <small>Practice programs &amp; debugging</small>
-              </span>
-
-              <span class="period">Learning</span>
-            </summary>
-
-            <p>
-              Learning pointers, arrays, memory, and debugging with GDB in C.
-              Practicing Python list operations and command-line programs,
-              alongside basic HTML and JavaScript.
-            </p>
-          </details>
-        </div>
-      </section>
-
-      <!-- SKILLS -->
-      <section id="skills" class="reveal">
-        <h2>Skills</h2>
-
-        <ul class="skill-list" aria-label="Technical skills">
-          <li class="skill-pill">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <rect x="3" y="4" width="18" height="16" rx="3" />
-              <path d="m7 8 3 4-3 4m6 0h4" />
-            </svg>
-            <span>Linux</span>
-          </li>
-
-          <li class="skill-pill">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <rect x="8" y="2" width="8" height="6" rx="1.5" />
-              <rect x="2" y="16" width="7" height="6" rx="1.5" />
-              <rect x="15" y="16" width="7" height="6" rx="1.5" />
-              <path d="M12 8v4M5.5 16v-4h13v4" />
-            </svg>
-            <span>Networking Fundamentals</span>
-          </li>
-
-          <li class="skill-pill">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M3 19c6-1 5-12 14-16-1 6 0 10 4 16Z" />
-              <path d="M3 22h18" />
-            </svg>
-            <span>Wireshark</span>
-          </li>
-
-          <li class="skill-pill">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="m12 2 8 4v6c0 5-8 10-8 10s-8-5-8-10V6Z" />
-              <path d="M8 9h8l-3-3m3 9H8l3 3" />
-            </svg>
-            <span>Burp Suite</span>
-          </li>
-
-          <li class="skill-pill">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <circle cx="12" cy="12" r="9" />
-              <path d="M15.5 8.5a5 5 0 1 0 0 7" />
-            </svg>
-            <span>C Programming</span>
-          </li>
-
-          <li class="skill-pill">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M12 3H8a3 3 0 0 0-3 3v5h10V7h4a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3h-4v4H9a3 3 0 0 1-3-3v-4H2v-4a3 3 0 0 1 3-3" />
-              <path d="M12 3h3a3 3 0 0 1 3 3v1M9 17h6" />
-              <circle cx="9" cy="6" r=".7" fill="currentColor" stroke="none" />
-              <circle cx="12" cy="18.5" r=".7" fill="currentColor" stroke="none" />
-            </svg>
-            <span>Python</span>
-          </li>
-
-          <li class="skill-pill">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <rect x="7" y="7" width="10" height="13" rx="5" />
-              <path d="m9 3 3 4 3-4M3 8l4 3m-4 4h4m-4 6 4-3m14-10-4 3m4 4h-4m4 6-4-3M12 8v12" />
-            </svg>
-            <span>GDB</span>
-          </li>
-
-          <li class="skill-pill">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18" />
-            </svg>
-            <span>HTML &amp; JavaScript</span>
-          </li>
-
-          <li class="skill-pill">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="m12 2 8 4v6c0 5-8 10-8 10S4 17 4 12V6Z" />
-              <path d="m8 12 3 3 5-6" />
-            </svg>
-            <span>Web Security Labs</span>
-          </li>
-        </ul>
-      </section>
-
-      <!-- PROJECTS -->
-      <section id="projects" class="reveal">
-        <header class="section-intro">
-          <span class="section-label">My Projects</span>
-          <h2>
-            Check out my latest<br class="desktop-break" />
-            work
-          </h2>
-          <p>
-            A collection of practice projects and ideas I'm exploring as I
-            learn. Click a project to see the approach.
-          </p>
-        </header>
-
-        <div class="project-grid" id="project-grid"></div>
-      </section>
-
-      <!-- CONTACT -->
-      <section id="contact" class="reveal">
-        <span class="section-label">Contact</span>
-        <h2>Get in Touch</h2>
-        <p>
-          Have a question, a project idea, or something interesting to share?
-          <button class="inline-link" id="contact-link" type="button">
-            Let's connect.
-          </button>
-        </p>
-      </section>
-
-      <!-- FOOTER -->
-      <footer>
-        <span id="footer-name"> </span>
-      </footer>
-    </main>
-
-    <!-- DOCK -->
-    <nav class="dock" aria-label="Portfolio navigation">
-      <a href="#hero" aria-label="Home" data-tip="Home">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-8H9v8H4a1 1 0 0 1-1-1Z" />
-        </svg>
-      </a>
-
-      <span class="divider"></span>
-
-      <a
-        href="https://github.com/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="GitHub"
-        data-tip="GitHub"
-      >
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <path
-            fill="currentColor"
-            stroke="none"
-            d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.94.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.57 0-1.23.44-2.24 1.15-3.03-.12-.29-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.62 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.69.11 2.98.72.79 1.15 1.8.11 3.03 4.33 0 5.28-2.63 5.56-5.14.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"
-          />
-        </svg>
-      </a>
-
-      <a
-        href="https://www.linkedin.com/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="LinkedIn"
-        data-tip="LinkedIn"
-      >
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <rect x="1.5" y="1.5" width="21" height="21" rx="1.5" fill="currentColor" stroke="none" />
-          <g fill="var(--bg)" stroke="none">
-            <circle cx="6.5" cy="6.8" r="1.6" />
-            <path d="M5 9.5h3v10H5ZM10 9.5h2.9v1.4c.6-1 1.5-1.7 3.1-1.7 3 0 3.6 1.9 3.6 4.5v5.8h-3v-5.2c0-1.3-.1-2.6-1.7-2.6s-1.9 1.3-1.9 2.5v5.3h-3Z" />
-          </g>
-        </svg>
-      </a>
-
-      <a
-        href="https://x.com/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="X"
-        data-tip="X"
-      >
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <path
-            fill="currentColor"
-            stroke="none"
-            d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.5 5.5 22H2.3l8.2-9.4L.8 2h6.5l5.5 7.2ZM17.9 20h1.7L6.4 3.9H4.6Z"
-          />
-        </svg>
-      </a>
-
-      <a
-        href="https://www.youtube.com/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="YouTube"
-        data-tip="YouTube"
-      >
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <path
-            fill="currentColor"
-            stroke="none"
-            d="M23 7.2a3.1 3.1 0 0 0-2.2-2.3C18.9 4.4 12 4.4 12 4.4s-6.9 0-8.8.5A3.1 3.1 0 0 0 1 7.2a32.2 32.2 0 0 0 0 9.6 3.1 3.1 0 0 0 2.2 2.3c1.9.5 8.8.5 8.8.5s6.9 0 8.8-.5a3.1 3.1 0 0 0 2.2-2.3 32.2 32.2 0 0 0 0-9.6Z"
-          />
-          <path d="m9.5 8.5 6 3.5-6 3.5Z" fill="var(--bg)" stroke="none" />
-        </svg>
-      </a>
-
-      <a
-        href="https://www.instagram.com/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Instagram"
-        data-tip="Instagram"
-      >
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <rect x="2" y="2" width="20" height="20" rx="5.5" />
-          <circle cx="12" cy="12" r="4.5" />
-          <circle cx="18" cy="6" r="1" fill="currentColor" stroke="none" />
-        </svg>
-      </a>
-
-      <a href="#contact" aria-label="Contact" data-tip="Contact">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <rect x="3" y="5" width="18" height="16" rx="2" />
-          <path d="M7 2v6m10-6v6M3 10h18" />
-        </svg>
-      </a>
-
-      <span class="divider"></span>
-
-      <button
-        id="theme"
-        type="button"
-        aria-label="Switch to light theme"
-        data-tip="Theme"
-      >
-        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <path d="M20.5 13.5A9 9 0 0 1 10.5 3a9 9 0 1 0 10 10.5Z" />
-          <path
-            d="m7 3 .4 1.2L9 4.5l-1.6.4L7 6l-.4-1.1L5 4.5l1.6-.3ZM3 10l.4 1.3L5 12l-1.6.4L3 14l-.4-1.6L1 12l1.6-.7Z"
-            fill="currentColor"
-            stroke="none"
-          />
-          <path
-            d="m14 7 .5 1.5L16 9l-1.5.5L14 11l-.5-1.5L12 9l1.5-.5Z"
-            fill="currentColor"
-            stroke="none"
-          />
-        </svg>
-
-        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <circle cx="12" cy="12" r="4" />
-          <path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2" />
-        </svg>
-      </button>
-    </nav>
-
-    <!-- PROJECT DIALOG -->
-    <dialog id="project-dialog">
-      <button class="close" type="button" aria-label="Close project">×</button>
-      <div id="project-content"></div>
-    </dialog>
-
-    <!-- TOAST -->
-    <div id="toast" role="status"></div>
-  </body>
-</html>
-          </li>
-
-          <li class="skill-pill">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="m12 2 8 4v6c0 5-8 10-8 10S4 17 4 12V6Z" />
-              <path d="m8 12 3 3 5-6" />
-            </svg>
-            <span>Web Security Labs</span>
-          </li>
-        </ul>
-      </section>
-
-      <section id="projects" class="reveal">
-        <header class="section-intro">
-          <span class="section-label">My Projects</span>
-          <h2>
-            Check out my latest<br class="desktop-break" />
-            work
-          </h2>
-          <p>
-            A collection of practice projects and ideas I'm exploring as I
-            learn. Click a project to see the approach.
-          </p>
-        </header>
-
-        <div class="project-grid" id="project-grid"></div>
-      </section>
-
-      <section id="contact" class="reveal">
-        <span class="section-label">Contact</span>
-        <h2>Get in Touch</h2>
-        <p>
-          Have a question, a project idea, or something interesting to share?
-          <button class="inline-link" id="contact-link">Let's connect.</button>
-        </p>
-      </section>
-
-      <footer>
-        <span id="footer-name"> </span>
-      </footer>
-    </main>
-
-    <nav class="dock" aria-label="Portfolio navigation">
-      <a href="#hero" aria-label="Home" data-tip="Home">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-8H9v8H4a1 1 0 0 1-1-1Z" />
-        </svg>
-      </a>
-
-      <span class="divider"></span>
-
-      <button data-social="github" aria-label="GitHub" data-tip="GitHub">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <path
-            fill="currentColor"
-            stroke="none"
-            d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.94.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.57 0-1.23.44-2.24 1.15-3.03-.12-.29-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.62 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.69.11 2.98.72.79 1.15 1.8 1.15 3.03 0 4.33-2.63 5.28-5.14 5.56.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"
-          />
-        </svg>
-      </button>
-
-      <button data-social="linkedin" aria-label="LinkedIn" data-tip="LinkedIn">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <rect x="1.5" y="1.5" width="21" height="21" rx="1.5" fill="currentColor" stroke="none" />
-          <g fill="var(--bg)" stroke="none">
-            <circle cx="6.5" cy="6.8" r="1.6" />
-            <path d="M5 9.5h3v10H5ZM10 9.5h2.9v1.4c.6-1 1.5-1.7 3.1-1.7 3 0 3.6 1.9 3.6 4.5v5.8h-3v-5.2c0-1.3-.1-2.6-1.7-2.6s-1.9 1.3-1.9 2.5v5.3h-3Z" />
-          </g>
-        </svg>
-      </button>
-
-      <button data-social="x" aria-label="X" data-tip="X">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <path
-            fill="currentColor"
-            stroke="none"
-            d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.5 5.5 22H2.3l8.2-9.4L.8 2h6.5l5.5 7.2ZM17.9 20h1.7L6.4 3.9H4.6Z"
-          />
-        </svg>
-      </button>
-
-      <button data-social="youtube" aria-label="YouTube" data-tip="YouTube">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <path
-            fill="currentColor"
-            stroke="none"
-            d="M23 7.2a3.1 3.1 0 0 0-2.2-2.3C18.9 4.4 12 4.4 12 4.4s-6.9 0-8.8.5A3.1 3.1 0 0 0 1 7.2a32.2 32.2 0 0 0 0 9.6 3.1 3.1 0 0 0 2.2 2.3c1.9.5 8.8.5 8.8.5s6.9 0 8.8-.5a3.1 3.1 0 0 0 2.2-2.3 32.2 32.2 0 0 0 0-9.6Z"
-          />
-          <path d="m9.5 8.5 6 3.5-6 3.5Z" fill="var(--bg)" stroke="none" />
-        </svg>
-      </button>
-
-      <button data-social="instagram" aria-label="Instagram" data-tip="Instagram">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <rect x="2" y="2" width="20" height="20" rx="5.5" />
-          <circle cx="12" cy="12" r="4.5" />
-          <circle cx="18" cy="6" r="1" fill="currentColor" stroke="none" />
-        </svg>
-      </button>
-
-      <button data-social="calendar" aria-label="Calendar" data-tip="Calendar">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <rect x="3" y="5" width="18" height="16" rx="2" />
-          <path d="M7 2v6m10-6v6M3 10h18" />
-        </svg>
-      </button>
-
-      <span class="divider"></span>
-
-      <button id="theme" aria-label="Switch to light theme" data-tip="Theme">
-        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <path d="M20.5 13.5A9 9 0 0 1 10.5 3a9 9 0 1 0 10 10.5Z" />
-          <path d="m7 3 .4 1.2L9 4.5l-1.6.4L7 6l-.4-1.1L5 4.5l1.6-.3ZM3 10l.4 1.3L5 12l-1.6.4L3 14l-.4-1.6L1 12l1.6-.7Z" fill="currentColor" stroke="none" />
-          <path d="m14 7 .5 1.5L16 9l-1.5.5L14 11l-.5-1.5L12 9l1.5-.5Z" fill="currentColor" stroke="none" />
-        </svg>
-
-        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <circle cx="12" cy="12" r="4" />
-          <path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2" />
-        </svg>
-      </button>
-    </nav>
-
-    <dialog id="project-dialog">
-      <button class="close" aria-label="Close project">×</button>
-      <div id="project-content"></div>
-    </dialog>
-
-    <div id="toast" role="status"></div>
-  </body>
-              </html>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Balajisundarraj — exploring Linux, programming, networking and web security."><title>Balajisundarraj</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:35px}body{--bg:#090a0b;--fg:#f5f5f5;--muted:#99999f;--card:#141415;--border:#282829;margin:0;background:var(--bg);color:var(--fg);font-family:Inter,Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;transition:background .3s,color .3s}body.light{--bg:#fafafa;--fg:#171719;--muted:#626268;--card:#eeeeef;--border:#ddd}main{max-width:620px;margin:88px auto 140px;padding:0 0}h1,h2,h3,p{margin:0}h1{font-size:56px;line-height:1.04;letter-spacing:-3.4px;font-weight:750}h2{font-size:29px;line-height:1.25;letter-spacing:-.9px;font-weight:700}p{color:var(--muted)}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid #72a7ff;outline-offset:5px}button{font:inherit;color:inherit;border:0;cursor:pointer}section{margin-top:32px}.hero{display:flex;align-items:flex-start;gap:24px}.intro{flex:1}.intro p{font-size:19px;line-height:1.45;margin-top:16px;letter-spacing:-.3px}.blue{color:#5794f5}.avatar{width:124px;height:124px;flex-shrink:0;border-radius:50%;border:2px solid var(--border);background:radial-gradient(ellipse at 40% 20%,#26333b,#14181b 55%,#101011);display:grid;place-items:center;position:relative;overflow:hidden}.avatar span{font:500 39px Georgia,serif;letter-spacing:-4px;color:#dedfdf}.avatar:after{content:'';position:absolute;bottom:16px;width:5px;height:5px;border-radius:100%;background:#43cb80;box-shadow:0 0 12px #43cb80}.music{margin-top:55px}.play-line{display:flex;align-items:center;gap:9px;font-size:12px;color:var(--muted);margin-bottom:12px}.play-label{background:#262627;color:#f4f4f4;padding:5px 9px;border-radius:5px;font-size:12px;font-weight:600;white-space:nowrap}.player{display:flex;align-items:center;gap:11px;border:1px solid var(--border);background:var(--card);padding:10px;border-radius:15px}.cover{width:56px;height:56px;border-radius:10px;flex-shrink:0}.track{flex:1;min-width:0}.track h3{font-size:15px;letter-spacing:-.3px;line-height:1.3}.track p{font-size:12px;margin-top:2px}.waves{height:17px;display:flex;gap:2px;align-items:center;margin-bottom:4px}.waves i{background:#25ce66;width:3px;height:var(--h);border-radius:3px;animation:wave .8s ease-in-out infinite alternate;animation-delay:var(--d);animation-play-state:paused}.playing .waves i{animation-play-state:running}@keyframes wave{to{height:3px}}.play-circle{border-radius:50%;width:37px;height:37px;display:grid;place-items:center;background:#282829;flex-shrink:0;color:white;font-size:13px}.about p{margin-top:4px;line-height:1.5}.experience{margin-top:31px}.exp-row{display:flex;align-items:center;gap:15px;margin-top:17px}.exp-icon{width:47px;height:47px;display:grid;place-items:center;flex-shrink:0;background:var(--card);border:1px solid var(--border);border-radius:50%;color:#dfdfe3;font-family:monospace;font-size:19px}.exp-body{flex:1}.exp-top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}.exp-top h3{font-size:19px;line-height:1.25;letter-spacing:-.4px}.exp-top span{white-space:nowrap;color:var(--muted);font-size:13px}.exp-body p{font-size:12px;margin-top:2px}.skills{margin-top:32px}.skill-cloud{position:relative;margin-top:14px;transition:height .8s;overflow:hidden}.skill{position:absolute;left:0;top:0;display:block;white-space:nowrap;padding:7px 15px;font-size:13px;font-weight:500;border:1px solid #303032;border-radius:99px;background:#212123;color:#f5f5f5;transition:transform 1.25s cubic-bezier(.22,1,.36,1);will-change:transform}.projects{margin-top:75px}.section-intro{text-align:center;max-width:530px;margin:auto}.eyebrow{display:inline-block;background:var(--fg);color:var(--bg);border-radius:7px;padding:3px 10px;font-size:12px;font-weight:600;margin-bottom:14px}.section-intro h2{font-size:39px;letter-spacing:-1.7px}.section-intro p{font-size:16px;margin-top:12px;line-height:1.5}.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:32px}.project{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--bg)}.project-image{height:155px;background:#111417;padding:17px;overflow:hidden;position:relative}.terminal{background:#0a0d0f;border:1px solid #303238;border-radius:7px;height:126px;box-shadow:0 10px 28px #0004;padding:11px;font:10px/1.8 monospace;color:#acb5bb}.dots{display:flex;gap:4px;margin-bottom:10px}.dots i{width:5px;height:5px;border-radius:50%;background:#41474c}.dots i:first-child{background:#f17e72}.terminal .green{color:#4bd38a}.cursor{display:inline-block;width:5px;height:10px;background:#4bd38a;animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}.project-copy{padding:13px}.project h3{font-size:15px;letter-spacing:-.3px}.project p{font-size:12px;margin-top:7px;min-height:52px}.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:12px}.tags span{font-size:10px;background:var(--card);border-radius:4px;padding:2px 5px}.code-art{background:linear-gradient(145deg,#151a27,#0e1014);color:#9dbaff;font:11px/1.9 monospace}.window-title{font-size:9px;letter-spacing:1px;color:#79818f;margin-bottom:16px}.network-art{background:#101716;display:grid;place-items:center}.network-art svg{width:100%;height:100%}.contact{margin-top:80px;text-align:center}.contact h2{font-size:43px;letter-spacing:-1.8px}.contact p{font-size:17px;margin:16px auto 0;max-width:450px}.contact .blue{text-decoration:underline;text-underline-offset:4px}footer{margin-top:50px;text-align:center;font-size:11px;color:var(--muted)}.dock-wrap{position:fixed;bottom:17px;left:0;width:100%;display:flex;justify-content:center;z-index:30;pointer-events:none}.dock{pointer-events:auto;display:flex;align-items:center;gap:2px;padding:8px 10px;border:1px solid #303032;background:#202022d9;backdrop-filter:blur(16px);border-radius:18px;box-shadow:0 8px 35px #0004;height:58px}.dock a,.dock button{position:relative;display:flex;align-items:center;justify-content:center;width:36px;height:36px;background:transparent;border-radius:10px;color:#e4e4e7;transition:width .18s ease,height .18s ease,background .2s;flex-shrink:0}.dock a:hover,.dock button:hover{background:#ffffff0c}.dock svg{width:19px;height:19px;flex-shrink:0;transition:transform .18s}.dock a:hover svg,.dock button:hover svg{transform:scale(1.22)}.divider{height:27px;width:1px;background:#ffffff16;margin:0 3px}.dock [data-tip]:before{content:attr(data-tip);position:absolute;bottom:calc(100% + 13px);left:50%;transform:translate(-50%,4px);font-size:11px;padding:4px 8px;background:#272729;border:1px solid #444;border-radius:6px;opacity:0;pointer-events:none;transition:.15s;white-space:nowrap;color:#fff}.dock [data-tip]:hover:before,.dock [data-tip]:focus-visible:before{opacity:1;transform:translate(-50%,0)}.reveal{animation:appear .7s both;animation-delay:var(--delay,0s)}@keyframes appear{from{opacity:0;transform:translateY(10px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}@media(max-width:700px){main{margin:55px auto 120px;padding:0 24px;max-width:620px}h1{font-size:42px;letter-spacing:-2.3px}.hero{gap:16px}.avatar{width:88px;height:88px}.avatar span{font-size:30px}.intro p{font-size:16px}.music{margin-top:38px}.exp-top h3{font-size:16px}.exp-top span{font-size:11px}.section-intro h2{font-size:33px}.exp-row{gap:11px}.exp-icon{width:40px;height:40px}.contact h2{font-size:37px}}@media(max-width:410px){main{padding:0 19px}.avatar{width:69px;height:69px}h1{font-size:36px}.intro p{font-size:14px}.play-line{font-size:10px}.project-grid{grid-template-columns:1fr}.project-image{height:170px}.exp-top{display:block}.exp-top span{font-size:10px}.dock{gap:0;padding:7px}.dock a,.dock button{width:33px}.skill{font-size:12px;padding:7px 12px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+h1{font-size:clamp(34px,5vw,53px);overflow-wrap:anywhere;letter-spacing:-2.5px}.contact-launch{display:inline-flex;align-items:center;justify-content:center;gap:9px;width:52px;min-width:52px;height:52px;padding:7px;margin-top:24px;border:0;border-radius:0;background:transparent;color:var(--fg);font-size:14px;font-weight:600;position:relative;transition:opacity .2s,transform .2s}.contact-launch:hover{transform:translateY(-2px)}.contact-launch svg{width:38px;height:38px}.contact-launch.launching{visibility:hidden;opacity:0;transform:scale(.65);pointer-events:none}.paper-rocket{position:fixed;width:44px;height:44px;z-index:100;pointer-events:none;color:var(--fg);filter:drop-shadow(0 2px 8px #6baaff55);transform-origin:center;will-change:transform,opacity}.paper-rocket svg{width:100%;height:100%;overflow:visible}.burst-particle{position:fixed;width:5px;height:5px;border-radius:50%;z-index:101;pointer-events:none}.contact-status{min-height:20px;font-size:12px!important;margin-top:13px!important;color:var(--muted)}
+@media(max-width:700px){h1{font-size:36px;letter-spacing:-1.8px}}@media(max-width:410px){h1{font-size:30px}.hero{gap:10px}.avatar{width:59px;height:59px}}
+
+.music{margin-top:32px}
+</style><link rel="stylesheet" href="robot.css"></head><body>
+<!-- Edit the text, project details and dock URLs directly here. -->
+<main id="home">
+<header class="hero reveal"><div class="intro"><h1>Hi, I'm Balajisundarraj</h1><p>Learning cybersecurity | Linux enthusiast | C & Python | Understanding systems, one experiment at a time<span class="blue">.</span></p></div><div class="avatar" aria-label="Balajisundarraj monogram"><span>bs.</span></div></header>
+<section class="music reveal" style="--delay:.08s" aria-label="Music player"><div class="player" id="player"><div class="robot-stage" aria-hidden="true"><div class="robot-companion" hidden><span class="robot-hello">Hi! <span class="hello-moon">☾</span></span><div class="robot-rig"><div class="robot-part robot-right"><img class="robot-body" src="robot.png" alt=""></div><div class="robot-part robot-left"><img class="robot-body" src="robot.png" alt=""></div><div class="robot-part robot-upper"><img class="robot-body" src="robot.png" alt=""></div></div></div><div class="robot-peek" hidden><img src="robot.png" alt=""></div></div><svg class="cover" viewBox="0 0 100 100" aria-label="Late Night Focus album cover" role="img"><rect width="100" height="100" rx="12" fill="#142936"/><text x="23" y="16" fill="#b1d2df" font-size="5" letter-spacing="2">LATE NIGHT</text><circle cx="70" cy="24" r="8" fill="#c2e8f3"/><path d="M0 76 25 37 61 81 86 65 100 83V100H0" fill="#244d64"/><path d="m0 91 53-46 47 39v16H0" fill="#1c3d52"/><path d="m0 91 32-31 29 30 14-17 25 14v13H0" fill="#102c3d"/><text x="25" y="91" fill="#c2e1ee" font-size="7" letter-spacing="4">FOCUS</text></svg><div class="track"><div class="waves" aria-hidden="true" id="waves"></div><h3>Late Night Focus</h3><p>Original ambient · a little space to think</p></div><button class="play-circle" id="play" aria-label="Play music" aria-pressed="false">▶</button></div><audio id="audio" src="focus.wav" loop preload="none"></audio></section>
+<section class="about reveal" style="--delay:.16s" id="about"><h2>About</h2><p>I'm Balajisundarraj. I enjoy understanding how computers work, writing code, and exploring cybersecurity. My learning revolves around Linux, networking, C, Python, and web security. I like breaking a problem into small pieces, experimenting in a lab, and learning by doing. This is my little corner of the internet for the things I build and discover.</p></section>
+<section class="experience reveal" style="--delay:.2s" id="experience"><h2>Experience</h2>
+<div class="exp-row" style="align-items:flex-start"><div class="exp-icon" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6z"/><path d="m8 12 3 3 5-6"/></svg></div><div class="exp-body"><div class="exp-top"><h3>Cybersecurity Intern</h3><span>4 months</span></div><p style="color:var(--fg);margin-top:4px">Ocentteu Company</p><p style="font-size:13px;line-height:1.6;margin-top:8px">Research and analyze cybersecurity cases as part of a four-month internship, focusing on understanding security incidents and documenting findings.</p></div></div>
+</section>
+<section class="experience reveal" style="--delay:.24s"><h2>What I'm exploring</h2>
+<div class="exp-row"><div class="exp-icon">&gt;_</div><div class="exp-body"><div class="exp-top"><h3>Linux & Systems</h3><span>Learning · Building</span></div><p>Command line, processes, and how things work underneath</p></div></div>
+<div class="exp-row"><div class="exp-icon">{ }</div><div class="exp-body"><div class="exp-top"><h3>Programming & Debugging</h3><span>C · Python · GDB</span></div><p>Pointers, memory, and turning bugs into lessons</p></div></div>
+<div class="exp-row"><div class="exp-icon">⌁</div><div class="exp-body"><div class="exp-top"><h3>Networking Fundamentals</h3><span>Packets · Protocols</span></div><p>Following the packet and connecting the dots</p></div></div>
+<div class="exp-row"><div class="exp-icon">&lt;/&gt;</div><div class="exp-body"><div class="exp-top"><h3>Web Development</h3><span>HTML · JavaScript</span></div><p>Simple, responsive interfaces and useful little tools</p></div></div>
+<div class="exp-row"><div class="exp-icon">#</div><div class="exp-body"><div class="exp-top"><h3>Web Security Labs</h3><span>Practice · Research</span></div><p>Learning security through hands-on, local lab experiments</p></div></div>
+</section>
+<section class="skills" id="skills"><h2>Skills</h2><div class="skill-cloud" id="skill-cloud" aria-label="Skills"><span class="skill">Linux</span><span class="skill">Networking Fundamentals</span><span class="skill">Wireshark</span><span class="skill">Burp Suite</span><span class="skill">C Programming</span><span class="skill">Python</span><span class="skill">GDB</span><span class="skill">HTML & JavaScript</span><span class="skill">Web Security Labs</span></div></section>
+<!-- Replace these example project entries with your own work. -->
+<section class="projects" id="projects"><div class="section-intro"><span class="eyebrow">My Projects</span><h2>Check out my latest work</h2><p>A space for the things I build, the problems I explore, and the lessons along the way.</p></div><div class="project-grid">
+<article class="project"><div class="project-image"><div class="terminal"><div class="dots"><i></i><i></i><i></i></div><div><span class="green">balaji@linux</span>:~$ ./learn</div><div>Understanding the system...</div><div>[ok] curiosity loaded</div><div><span class="green">&gt;</span> <span class="cursor"></span></div></div></div><div class="project-copy"><h3>Linux Lab Notes</h3><p>Example project · A place for command-line experiments, useful commands, and system discoveries.</p><div class="tags"><span>Linux</span><span>Shell</span></div></div></article>
+<article class="project"><div class="project-image code-art"><div class="window-title">HELLO.C</div><div><span style="color:#c89fe9">int</span> main(void) {</div><div>&nbsp; printf(<span style="color:#a8c795">"Keep learning.\\n"</span>);</div><div>&nbsp; return <span style="color:#e8b67b">0</span>;</div><div>}</div></div><div class="project-copy"><h3>C & GDB Playground</h3><p>Example project · Small programs to explore pointers, memory, and debugging one step at a time.</p><div class="tags"><span>C</span><span>GDB</span></div></div></article>
+<article class="project"><div class="project-image network-art"><svg viewBox="0 0 250 130" fill="none"><path d="M45 65h65m30 0h65M125 32v22m0 22v22" stroke="#426b5c" stroke-dasharray="4 5"/><g stroke="#78b89b" fill="#172b23"><rect x="24" y="47" width="39" height="35" rx="7"/><rect x="105" y="47" width="39" height="35" rx="7"/><rect x="188" y="47" width="39" height="35" rx="7"/><circle cx="125" cy="22" r="12"/><circle cx="125" cy="110" r="12"/></g><circle r="3" fill="#56d38a"><animateMotion dur="4s" repeatCount="indefinite" path="M45 65H205"/></circle><path d="m35 60 5 5-5 5m9 0h9m63-10 5 5-5 5m9 0h9m64-10 5 5-5 5m9 0h9" stroke="#a4ccb9"/></svg></div><div class="project-copy"><h3>Packet Explorer</h3><p>Example project · Notes on network traffic, protocols, and understanding what happens on the wire.</p><div class="tags"><span>Wireshark</span><span>Networking</span></div></div></article>
+<article class="project"><div class="project-image"><div class="terminal"><div class="dots"><i></i><i></i><i></i></div><div><span class="green">LOCAL SECURITY LAB</span></div><div>target: localhost</div><div>mode: learn & understand</div><div style="color:#7e9dd0">[+] explore. test. document.</div></div></div><div class="project-copy"><h3>Web Security Notebook</h3><p>Example project · Documenting local lab exercises and learning how web vulnerabilities work.</p><div class="tags"><span>Burp Suite</span><span>Web Security</span></div></div></article>
+</div></section>
+<section class="contact" id="contact"><span class="eyebrow">Contact</span><h2>Get in Touch</h2><p>Curious about something I'm working on?<br>Find me around the web. Let's talk code, Linux, and all the things we're learning.</p><button class="contact-launch" id="contact-launch" aria-label="Contact me — launch paper rocket" title="Contact me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4zM11 13 22 2"/></svg></button><p class="contact-status" id="contact-status" role="status" aria-live="polite"></p></section><footer>© <span id="year"></span> Balajisundarraj</footer>
+</main>
+<nav class="dock-wrap" aria-label="Main navigation"><div class="dock" id="dock"></div></nav>
+<script>
+// EDIT YOUR LINKS HERE. Empty links lead to the contact section until you add yours.
+const PROFILE = {github:'',linkedin:'',x:'',youtube:'',instagram:'',calendar:''};
+const paths={home:'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>',github:'<path d="M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 0 0-1-3c3-.3 6-1.5 6-6a4.7 4.7 0 0 0-1.3-3.3A4.4 4.4 0 0 0 18.6 2S17.4 1.7 15 3.3a12 12 0 0 0-6 0C6.6 1.7 5.4 2 5.4 2a4.4 4.4 0 0 0-.1 3.7A4.7 4.7 0 0 0 4 9c0 4.5 3 5.7 6 6a3.5 3.5 0 0 0-1 3v4"/>',linkedin:'<rect x="3" y="3" width="18" height="18" rx="1" fill="currentColor" stroke="none"/><path d="M7 10v7m0-10v.1m4 10v-7m0 3c0-4 6-4 6 0v4" stroke="#202022" stroke-width="2.3"/>',x:'<path d="M4 3h4l12 18h-4zM20 3 4 21"/>',youtube:'<rect x="2.5" y="5" width="19" height="14" rx="4" fill="currentColor" stroke="none"/><path d="m10 9 5 3-5 3z" fill="#202022" stroke="none"/>',instagram:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".7" fill="currentColor"/>',calendar:'<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M16 3v4M8 3v4M4 11h16"/>',moon:'<path d="M20 14.4A8.5 8.5 0 0 1 9.6 4 8.5 8.5 0 1 0 20 14.4Z"/><path d="M17 2v4m-2-2h4M22 7v2m-1-1h2"/>'};
+const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[k]}</svg>`;
+const dock=document.querySelector('#dock');
+['home','github','linkedin','x','youtube','instagram','calendar'].forEach((k,i)=>{if(i===1||i===6)dock.insertAdjacentHTML('beforeend','<span class="divider"></span>');let a=document.createElement('a');let label=({home:'Home',github:'GitHub',linkedin:'LinkedIn',x:'X',youtube:'YouTube',instagram:'Instagram',calendar:'Calendar'})[k];a.href=k==='home'?'#home':PROFILE[k]||'#contact';if(PROFILE[k]){a.target='_blank';a.rel='noopener noreferrer'}a.setAttribute('aria-label',label);a.dataset.tip=label;a.innerHTML=svg(k);dock.append(a)});
+dock.insertAdjacentHTML('beforeend',`<span class="divider"></span><button id="theme" aria-label="Switch color theme" data-tip="Theme">${svg('moon')}</button>`);
+const theme=document.querySelector('#theme');try{document.body.classList.toggle('light',localStorage.getItem('theme')==='light')}catch{}theme.onclick=()=>{document.body.classList.toggle('light');try{localStorage.setItem('theme',document.body.classList.contains('light')?'light':'dark')}catch{}};
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');dock.addEventListener('pointermove',e=>{if(reduced.matches||e.pointerType==='touch')return;dock.querySelectorAll('a,button').forEach(el=>{const r=el.getBoundingClientRect(),d=Math.abs(e.clientX-(r.left+r.width/2)),size=36+Math.max(0,1-d/100)*13;el.style.width=size+'px';el.style.height=size+'px'})});dock.addEventListener('pointerleave',()=>dock.querySelectorAll('a,button').forEach(el=>{el.style.width='';el.style.height=''}));
+const waves=document.querySelector('#waves');[3,5,8,4,11,16,9,6,13,18,10,8,5,7].forEach((h,i)=>waves.insertAdjacentHTML('beforeend',`<i style="--h:${h}px;--d:${-i*.12}s"></i>`));
+const audio=document.querySelector('#audio'),play=document.querySelector('#play'),label=document.querySelector('#play-label'),player=document.querySelector('#player');async function toggleMusic(){try{if(audio.paused)await audio.play();else audio.pause()}catch{play.setAttribute('aria-label','Try playing music again')}}function syncMusic(){const p=!audio.paused;player.classList.toggle('playing',p);play.textContent=p?'Ⅱ':'▶';play.setAttribute('aria-label',p?'Pause music':'Play music');play.setAttribute('aria-pressed',String(p));if(label)label.textContent=p?'Pause Song Ⅱ':'Play Song ▶'}audio.addEventListener('play',syncMusic);audio.addEventListener('pause',syncMusic);play.onclick=toggleMusic;if(label)label.onclick=toggleMusic;
+// Five repeating layouts. Each skill moves smoothly to a new position, with no icons.
+const cloud=document.querySelector('#skill-cloud'),pills=[...cloud.children];let phase=0;const orders=[[0,1,2,3,4,5,6,7,8],[4,5,6,7,8,0,1,2,3],[8,2,0,5,1,7,3,6,4],[1,6,3,8,5,2,4,0,7],[7,0,4,2,6,3,8,1,5]];function layout(){const max=cloud.clientWidth;let x=0,y=0,row=0;orders[phase].forEach(i=>{const p=pills[i],w=p.offsetWidth,h=p.offsetHeight;if(x+w>max&&x>0){x=0;y+=row+10;row=0}p.style.transform=`translate(${x}px,${y}px)`;x+=w+10;row=Math.max(row,h)});cloud.style.height=y+row+3+'px'}layout();new ResizeObserver(layout).observe(cloud);setInterval(()=>{if(document.hidden||reduced.matches)return;phase=(phase+1)%5;layout()},3000);document.querySelector('#year').textContent=new Date().getFullYear();
+
+const contactLaunch=document.querySelector('#contact-launch'),contactStatus=document.querySelector('#contact-status');
+contactLaunch.addEventListener('click',async()=>{
+ if(contactLaunch.disabled)return;
+ contactLaunch.disabled=true;contactStatus.textContent='';
+ if(reduced.matches){contactStatus.textContent='Thanks for stopping by!';contactLaunch.disabled=false;return;}
+ const rect=contactLaunch.getBoundingClientRect(),startX=rect.left+rect.width/2-22,startY=rect.top+rect.height/2-22;
+ const endX=Math.min(innerWidth-62,Math.max(36,startX+Math.min(170,innerWidth*.23))),endY=Math.max(62,startY-Math.min(310,innerHeight*.43));
+ const rocket=document.createElement('div');rocket.className='paper-rocket';rocket.style.left=startX+'px';rocket.style.top=startY+'px';rocket.innerHTML='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M4 20 43 5 29 44 22 27Z" fill="none"/><path d="M22 27 43 5M22 27l-2 10 7-6"/></svg>';document.body.append(rocket);contactLaunch.classList.add('launching');
+ try{
+ await rocket.animate([{transform:'translate(0,0) rotate(12deg) scale(.45)',opacity:0},{transform:'translate(-15px,-12px) rotate(-10deg) scale(1)',opacity:1,offset:.16},{transform:`translate(${(endX-startX)*.35}px,${(endY-startY)*.3}px) rotate(5deg) scale(1)`,opacity:1,offset:.5},{transform:`translate(${endX-startX}px,${endY-startY}px) rotate(20deg) scale(.7)`,opacity:1}],{duration:1150,easing:'cubic-bezier(.4,0,.65,1)',fill:'forwards'}).finished;
+ rocket.remove();const particles=[];
+ for(let i=0;i<22;i++){const dot=document.createElement('i');dot.className='burst-particle';dot.style.left=(endX+22)+'px';dot.style.top=(endY+22)+'px';dot.style.background=['#f4f4f5','#64a0ff','#39ce7c'][i%3];document.body.append(dot);const angle=i/22*Math.PI*2,distance=35+Math.random()*65;particles.push(dot.animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:`translate(${Math.cos(angle)*distance}px,${Math.sin(angle)*distance+20}px) scale(0)`,opacity:0}],{duration:650+Math.random()*250,easing:'cubic-bezier(.1,.7,.3,1)',fill:'forwards'}).finished.then(()=>dot.remove()))}
+ await Promise.all(particles);contactStatus.textContent='Thanks for stopping by!';
+ }finally{rocket.remove();contactLaunch.classList.remove('launching');contactLaunch.disabled=false}
+});
+</script><script src="robot.js"></script></body></html>
