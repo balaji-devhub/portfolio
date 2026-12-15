@@ -1,0 +1,85 @@
+.music {
+  margin-top: 55px;
+}
+.play-line {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.play-label {
+  background: #262627;
+  color: #f4f4f4;
+  padding: 5px 9px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.player {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  padding: 10px;
+  border-radius: 15px;
+}
+.cover {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+.track {
+  flex: 1;
+  min-width: 0;
+}
+.track h3 {
+  font-size: 15px;
+  letter-spacing: -0.3px;
+  line-height: 1.3;
+}
+.track p {
+  font-size: 12px;
+  margin-top: 2px;
+}
+.waves {
+  height: 17px;
+  display: flex;
+  gap: 2px;
+  align-items: center;
+  margin-bottom: 4px;
+}
+.waves i {
+  background: #25ce66;
+  width: 3px;
+  height: var(--h);
+  border-radius: 3px;
+  animation: wave 0.8s ease-in-out infinite alternate;
+  animation-delay: var(--d);
+  animation-play-state: paused;
+}
+.playing .waves i {
+  animation-play-state: running;
+}
+@keyframes wave {
+  to {
+    height: 3px;
+  }
+}
+.play-circle {
+  border-radius: 50%;
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  background: #282829;
+  flex-shrink: 0;
+  color: white;
+  font-size: 13px;
+}
+
+.music { --delay: 0.08s; }

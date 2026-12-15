@@ -1,0 +1,82 @@
+.dock-wrap {
+  position: fixed;
+  bottom: 17px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 30;
+  pointer-events: none;
+}
+.dock {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 8px 10px;
+  border: 1px solid #303032;
+  background: #202022d9;
+  backdrop-filter: blur(16px);
+  border-radius: 18px;
+  box-shadow: 0 8px 35px #0004;
+  height: 58px;
+}
+.dock a,
+.dock button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: transparent;
+  border-radius: 10px;
+  color: #e4e4e7;
+  transition:
+    width 0.18s ease,
+    height 0.18s ease,
+    background 0.2s;
+  flex-shrink: 0;
+}
+.dock a:hover,
+.dock button:hover {
+  background: #ffffff0c;
+}
+.dock svg {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+  transition: transform 0.18s;
+}
+.dock a:hover svg,
+.dock button:hover svg {
+  transform: scale(1.22);
+}
+.divider {
+  height: 27px;
+  width: 1px;
+  background: #ffffff16;
+  margin: 0 3px;
+}
+.dock [data-tip]:before {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: calc(100% + 13px);
+  left: 50%;
+  transform: translate(-50%, 4px);
+  font-size: 11px;
+  padding: 4px 8px;
+  background: #272729;
+  border: 1px solid #444;
+  border-radius: 6px;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.15s;
+  white-space: nowrap;
+  color: #fff;
+}
+.dock [data-tip]:hover:before,
+.dock [data-tip]:focus-visible:before {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}

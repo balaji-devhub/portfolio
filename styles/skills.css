@@ -1,0 +1,25 @@
+.skills {
+  margin-top: 32px;
+}
+.skill-cloud {
+  position: relative;
+  margin-top: 14px;
+  transition: height 0.8s;
+  overflow: hidden;
+}
+.skill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  white-space: nowrap;
+  padding: 7px 15px;
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid #303032;
+  border-radius: 99px;
+  background: #212123;
+  color: #f5f5f5;
+  transition: transform 1.25s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}

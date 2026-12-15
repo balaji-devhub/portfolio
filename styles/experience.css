@@ -1,0 +1,56 @@
+.about p {
+  margin-top: 4px;
+  line-height: 1.5;
+}
+.experience {
+  margin-top: 31px;
+}
+.exp-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 17px;
+}
+.exp-icon {
+  width: 47px;
+  height: 47px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: #dfdfe3;
+  font-family: monospace;
+  font-size: 19px;
+}
+.exp-body {
+  flex: 1;
+}
+.exp-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: baseline;
+}
+.exp-top h3 {
+  font-size: 19px;
+  line-height: 1.25;
+  letter-spacing: -0.4px;
+}
+.exp-top span {
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 13px;
+}
+.exp-body p {
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+#about { --delay: 0.16s; }
+#experience { --delay: 0.2s; }
+#exploring { --delay: 0.24s; }
+#experience .exp-row { align-items: flex-start; }
+#experience .company { color: var(--fg); margin-top: 4px; }
+#experience .description { font-size: 13px; line-height: 1.6; margin-top: 8px; }
